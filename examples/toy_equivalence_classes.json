@@ -1,0 +1,43 @@
+{
+  "transcripts": [
+    {
+      "name": "TX_A",
+      "effective_length": 1000
+    },
+    {
+      "name": "TX_B",
+      "effective_length": 2000
+    },
+    {
+      "name": "TX_C",
+      "effective_length": 1500
+    }
+  ],
+  "classes": [
+    {
+      "compatible": [
+        "TX_A"
+      ],
+      "count": 60
+    },
+    {
+      "compatible": [
+        "TX_B"
+      ],
+      "count": 30
+    },
+    {
+      "compatible": [
+        "TX_A",
+        "TX_B"
+      ],
+      "count": 90
+    },
+    {
+      "compatible": [
+        "TX_C"
+      ],
+      "count": 20
+    }
+  ]
+}
