@@ -2,7 +2,7 @@
 
 **Tasnim Ansari | M.S. Bioinformatics & Computational Biology, University of Maryland**
 
-Supplementary educational implementation of transcript abundance estimation, extending BIOI607 coursework concepts. Newly written portfolio code; not a recovered graded assignment.
+Supplementary educational implementation of transcript abundance estimation, extending BIOI607 coursework concepts. 
 
 ## Scientific question
 
