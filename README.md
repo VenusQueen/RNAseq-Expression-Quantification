@@ -27,7 +27,15 @@ python -m unittest discover -s tests -v
 python src/quantification.py --input examples/toy_equivalence_classes.json --out results
 ```
 
-Outputs: abundance.tsv and convergence.json. Analytical expectations above are not observed execution results until the CI run is verified.
+Outputs: abundance.tsv and convergence.json. The analytical expectations were confirmed in [GitHub Actions run 47258927852](https://github.com/VenusQueen/RNAseq-Expression-Quantification/actions/runs/47258927852). All seven tests passed and the example converged in 31 iterations.
+
+| Transcript | Estimated fragments | TPM |
+|---|---:|---:|
+| TX_A | 120.000000 | 734693.877497 |
+| TX_B | 60.000000 | 183673.469438 |
+| TX_C | 20.000000 | 81632.653065 |
+
+The reported TPM sum is 1000000.000000. Values are transcribed from the successful run logs; these validate the synthetic fixture only.
 
 ## Repository contents
 
